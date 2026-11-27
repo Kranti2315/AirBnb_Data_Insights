@@ -100,5 +100,3 @@ This project helped me improve my practical knowledge of Pandas, NumPy, Matplotl
 
 ---
 
-**Project Type:** MCA Data Science Practical  
-**Domain:** Data Analysis and Exploratory Data Analysis
